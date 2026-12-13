@@ -739,7 +739,7 @@ function App() {
                     required
                   >
                     <option value="">Select User</option>
-
+                    <option value="all">All Users</option>
                     {users.map((person) => (
                       <option key={person._id} value={person._id}>
                         {person.name} ({person.email})
