@@ -8,7 +8,12 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "https://task-flow-alpha-lime.vercel.app",
+    "http://localhost:5173"
+  ]
+}));
 app.use(express.json());
 
 connectDB();
