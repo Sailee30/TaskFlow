@@ -576,10 +576,6 @@ function App() {
                 <h2>Welcome to TaskFlow</h2>
                 <p>Manage your team and keep track of tasks.</p>
               </div>
-
-              <button onClick={() => navigate("tasks")}>
-                + Assign New Task
-              </button>
             </section>
 
             <section className="stats-grid">
